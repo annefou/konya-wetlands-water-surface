@@ -2,6 +2,10 @@
 
 Numbers read from `results/water_balance_claims.json` (2026-10-24).
 
+> **What the headline number was computed on** (not published): the committed file with one row per date, site or record, or `none` and why. `pixi run build-chain-draft` stops without it.
+
+<!-- sample: results/spei_water_years.csv -->
+
 ## Field-by-field draft
 
 <!-- field: outcome -->

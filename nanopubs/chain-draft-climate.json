@@ -4,7 +4,7 @@
   "chain_shape": "paper-rooted",
   "source": {
     "repository": "https://github.com/annefou/konya-wetlands-water-surface",
-    "commit": "e6f8b2eaa67d113f88a0e9ef981839de94d2e2f9",
+    "commit": "c8f4384a26889db70aed2f7f97108ceebd5a642a",
     "figure": "figures/akgol_scenes.png"
   },
   "steps": [
@@ -121,7 +121,7 @@
         "outcome": "konya-wetland-decline-meteorology-outcome",
         "label": "Rainfall does not explain the Konya wetland collapse: wet years no longer refill them; warming adds evaporative demand",
         "repo": "https://doi.org/10.5281/zenodo.23948920",
-        "date": "2026-11-04",
+        "date": "2026-10-23",
         "validationStatus": "https://w3id.org/sciencelive/o/terms/PartiallySupported",
         "conclusion": "The weather alone does not account for the decline. Over the Konya Closed Basin, precipitation in water years 1991-2025 changed by -14 mm per decade (95% interval -36 to +8), not a significant trend, and the last decade was 10% drier than the 1990s. In the wettest years, with similar rainfall in both periods (446-555 mm in 1991-2005, 436-534 mm in 2011-2025), the four collapsed wetlands filled in spring to 67% of their 1984-1995 level before and to 23% after. Summer temperature rose by 0.49 degC per decade and potential evaporation by 33 mm per decade, both significant, so warming adds demand. Counting that demand (SPEI) makes the later wet years a little less wet, but equally wet years by SPEI still fill to about a third (66% against 22%). The decline is consistent with warming and with rising water use, not with a fall in rainfall.",
         "evidence": "ERA5-Land basin means over 1,442 HEALPix cells, water years 1991-2025, Theil-Sen per decade (95% interval): precipitation -14.4 mm (-36.3 to 7.9), mean 421 mm in 1991-2020; evaporation -3.9 mm (-17.3 to 5.7); P - E -6.2 mm (-18.3 to 7.0); potential evaporation +32.8 mm (1.3 to 66.4); June-August temperature +0.49 degC (0.17 to 0.77). 2016-2025 against 1991-2000: precipitation -10.0%, summer temperature +1.3 degC. Wet-year spring fill of Akgöl, Hotamış, Meke and Meyil: 67.5% (1995, 1996, 1997, 1999, 2002) against 22.6% (2011, 2015, 2017, 2019, 2022), wet = wettest third of each period. Same with one fixed threshold, the wettest third of the 1991-2020 normal (439 mm): 67.5% against 21.8% (2017 drops out). By SPEI per water year (Vicente-Serrano et al. 2010, doi:10.1175/2009JCLI2909.1; Thornthwaite evaporation, which rose by 77 mm from 1991-2000 to 2016-2025): 65.6% against 21.8% (wettest third of 1991-2020) and 65.6% against 21.2% (SPEI >= +1); the rain-defined wet years average SPEI 1.15 before and 0.86 after. Files: results/spei_wet_years.json, pipeline/04d_spei.py. Climate DT 2040s against 1991-2020: precipitation -16.3% (IFS-FESOM) and -14.3% (IFS-NEMO), summer temperature +2.85 and +2.34 degC. File: results/water_balance_claims.json.",
@@ -132,7 +132,7 @@
         "outcome": "nanopubs/drafts-climate/05_outcome.md",
         "label": "nanopubs/drafts-climate/05_outcome.md",
         "repo": "CITATION.cff",
-        "date": "CITATION.cff",
+        "date": "nanopubs/drafts-climate/05_outcome.md",
         "validationStatus": "nanopubs/drafts-climate/05_outcome.md",
         "conclusion": "nanopubs/drafts-climate/05_outcome.md",
         "evidence": "nanopubs/drafts-climate/05_outcome.md",

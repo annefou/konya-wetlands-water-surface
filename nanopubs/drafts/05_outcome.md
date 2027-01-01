@@ -2,6 +2,10 @@
 
 Numbers read from `results/claims.json`, `results/akgol_paper_years.csv`, `results/fill_by_decade.csv` and `results/basin_jrc.json` (2026-10-24).
 
+> **What the headline number was computed on** (not published): the committed file with one row per date, site or record, or `none` and why. `pixi run build-chain-draft` stops without it.
+
+<!-- sample: results/akgol_scenes.csv -->
+
 ## Field-by-field draft
 
 <!-- field: outcome -->
