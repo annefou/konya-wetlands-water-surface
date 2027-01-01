@@ -2,6 +2,10 @@
 
 Numbers read from `results/claims.json` (`C2_drying`) and `results/fill_by_decade.csv` (2026-10-24).
 
+> **What the headline number was computed on** (not published): the committed file with one row per date, site or record, or `none` and why. `pixi run build-chain-draft` stops without it.
+
+<!-- sample: results/site_years.csv -->
+
 ## Field-by-field draft
 
 <!-- field: outcome -->
